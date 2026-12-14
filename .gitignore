@@ -1,4 +1,5 @@
 # Archivos objeto y ejecutables de C
+o
 *.o
 *.out
 *.exe
