@@ -1,0 +1,17 @@
+# Archivos objeto y ejecutables de C
+*.o
+*.out
+*.exe
+merkle
+
+# Archivos de depuración y Valgrind
+*.dSYM/
+vgcore.*
+core
+
+# Configuración local de editores y sistema operativo
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
